@@ -1,0 +1,57 @@
+{
+  "symbol": "MULTI",
+  "assetBase": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+  "assetDescHash": "86a6c5e1afd413815f9cbc4422401f48a463fa7d9e74ad20050fda898dbddb92",
+  "ik": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5",
+  "events": [
+    {
+      "height": 279492,
+      "txid": "2f24f6c8b5febbe3e11e65a6d5cf3771b0b2ccc074bfd565b6f2288207bf001a",
+      "mintRaw": "500000",
+      "blockHashB64": "LFLtht7GUXlfEvC1H8UYyZ8oS2tA/M3pJTa/+H2y2gE=",
+      "role": "first-issuance"
+    },
+    {
+      "height": 279494,
+      "txid": "b9bf6dfeec270e52263a6234822f9388dc4342aa305def1ef5e6e5eb74dbaa1b",
+      "mintRaw": "250000",
+      "blockHashB64": "j3vaetD0NhbnP3HyjsUTg/0F0Caq2nc/ojUBaTVeJwM=",
+      "role": "re-issuance"
+    }
+  ],
+  "expectedBalances": [
+    {
+      "height": 279491,
+      "balanceRaw": "0"
+    },
+    {
+      "height": 279492,
+      "balanceRaw": "500000"
+    },
+    {
+      "height": 279493,
+      "balanceRaw": "500000"
+    },
+    {
+      "height": 279494,
+      "balanceRaw": "750000"
+    },
+    {
+      "height": 279516,
+      "balanceRaw": "750000"
+    },
+    {
+      "height": 279517,
+      "balanceRaw": "250000"
+    }
+  ],
+  "spend": {
+    "txidDisplay": "61243529c1bbd48848961daec525b4c80b2ac31ecbe5386f44e5c87c69b31dfe",
+    "height": 279517,
+    "blockHashB64": "GVdJbQ9Y/LyNPkvljBBMaPq/RAnV7JaOAEbznSzF6AA=",
+    "spentValue": 500000,
+    "nullifier": "7b5166d9c5875b668dc9f6063a57c7f31f7c0add8b24bde142ca9ee49ec25236",
+    "notePosition": 2054,
+    "noteCmx": "5b4bb09683e4a8a9f230b986992f7ba8cf5358e967aa055f2cb4abae051d9f2e"
+  }
+}

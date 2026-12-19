@@ -1,0 +1,8 @@
+packages:
+  - backend
+  - fe
+  - browser-plugin
+
+allowBuilds:
+  esbuild: true
+  spawn-sync: true

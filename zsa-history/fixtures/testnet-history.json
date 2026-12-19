@@ -1,0 +1,261 @@
+{
+  "name": "zsa-testnet-zkoool-plus-spec",
+  "description": "Real ZSA testnet identity + ZKOOL issuance facts, plus synthetic wallet expected balances for the task \u00a74 table. Private credentials are not included.",
+  "networkId": "test",
+  "genesisHash": "b72ba74341f9078f8e34b87252ac91075d01d99529ce597d39adab8b256e5303",
+  "lwdUrl": "https://zsa.methyl.cc",
+  "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/spec_example.db",
+  "assets": [
+    {
+      "symbol": "ZKOOL",
+      "assetDescHash": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "ik": "00f58efb23c3783218d37d5d88c77026690d1b4b51794f77e1aaa9f4fcab970657",
+      "assetIdUsedInFixtureWallets": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "note": "On this chain CompactTx.issuances exposes assetDescHash/ik/amount. asset_base is a derived Pallas point; fixture wallets key notes by a stable 32-byte id. See docs/dependencies.md.",
+      "issuanceAmountRaw": "1000000",
+      "finalized": true
+    },
+    {
+      "symbol": "zUSD",
+      "assetDescHash": "1113d0c924e01ad4eff0bd58e92eeb70ac7e1ebfac571756f6e3b4aeba23ad20",
+      "issuanceAmountRaw": "100",
+      "finalized": false,
+      "note": "PDF-published txids were NOT found on-chain; corrected txids in zsa-history/docs/verification.md"
+    }
+  ],
+  "blocks": [
+    {
+      "height": 191812,
+      "hash": "291ba0d43a2e6a1098da1ce0b58a4d27ee0220b83a0fd6602ee339287619dd02",
+      "hashBase64": "KRug1DouahCY2hzgtYpNJ+4CILg6D9ZgLuM5KHYZ3QI=",
+      "hashDisplayRev": "02dd19762839e32e60d60f3ab82002ee274d8ab5e01cda98106a2e3ad4a01b29",
+      "time": 1791078968,
+      "note": "Contains ZKOOL issuance tx 113c24662a515f988a74ef334b5d67cf6f1774ee6a2761c777c67a6e4a80e64c"
+    },
+    {
+      "height": 191816,
+      "hash": "8dcd183e84c675086a994256514614b5c6fe9631ff60bfaa46aede284a7f2702",
+      "note": "ZKOOL transfer 219f8c0d74d0f1ea8f67c1ee17ae8c3919645a0f677cf0a765c429b20689cf65 (500 units)",
+      "hashBase64": "jc0YPoTGdQhqmUJWUUYUtcb+ljH/YL+qRq7eKEp/JwI=",
+      "hashDisplayRev": "02277f4a28deae46aabf60ff3196fec6b51446515642996a0875c6843e18cd8d",
+      "time": 1791079150
+    },
+    {
+      "height": 279455,
+      "hash": "47215dcc1e8e56f2d2d4dc94a137086af0cdb7b05c0a82b263f57ee9a00b6403",
+      "hashBase64": "RyFdzB6OVvLS1NyUoTcIavDNt7BcCoKyY/V+6aALZAM=",
+      "note": "faucet credit to tmQzgsihh9cDNMukWkcVHJHADvig1nEqzd9"
+    },
+    {
+      "height": 279488,
+      "hash": "7c8892603c0cb6f9c79b7d4b0bcebe0df76b6051b596a423407587939d415902",
+      "hashBase64": "fIiSYDwMtvnHm31LC86+DfdrYFG1lqQjQHWHk51BWQI=",
+      "note": "self-issued HIST ZSA"
+    },
+    {
+      "height": 279492,
+      "hashB64": "LFLtht7GUXlfEvC1H8UYyZ8oS2tA/M3pJTa/+H2y2gE=",
+      "note": "first-issuance"
+    },
+    {
+      "height": 279494,
+      "hashB64": "j3vaetD0NhbnP3HyjsUTg/0F0Caq2nc/ojUBaTVeJwM=",
+      "note": "re-issuance"
+    }
+  ],
+  "issuances": [
+    {
+      "height": 191812,
+      "txid": "113c24662a515f988a74ef334b5d67cf6f1774ee6a2761c777c67a6e4a80e64c",
+      "txidInternalRev": "4ce6804a6e7ac677c761276aee74176fcf675d4b33ef748a985f512a66243c11",
+      "issuedAmount": "1000000",
+      "finalized": true,
+      "assetDescHash": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "ik": "00f58efb23c3783218d37d5d88c77026690d1b4b51794f77e1aaa9f4fcab970657",
+      "notesPublic": [
+        {
+          "role": "reference-zero",
+          "value": "0"
+        },
+        {
+          "role": "issued-value",
+          "value": "1000000"
+        }
+      ]
+    },
+    {
+      "height": 279488,
+      "txid": "ea3ad6489b4cd81aa36fa51d6add90fcd963317e7f453637cb106e7f9d27e06c",
+      "issuedAmount": "1000000",
+      "finalized": true,
+      "assetDescHash": "4adaae45a7bf6cb23f65fb7dd2628ad9aedd0c5d7486e77455851df85c8c4c01",
+      "ik": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5"
+    },
+    {
+      "height": 279492,
+      "txid": "2f24f6c8b5febbe3e11e65a6d5cf3771b0b2ccc074bfd565b6f2288207bf001a",
+      "issuedAmount": "500000",
+      "finalized": false,
+      "assetDescHash": "86a6c5e1afd413815f9cbc4422401f48a463fa7d9e74ad20050fda898dbddb92"
+    },
+    {
+      "height": 279494,
+      "txid": "b9bf6dfeec270e52263a6234822f9388dc4342aa305def1ef5e6e5eb74dbaa1b",
+      "issuedAmount": "250000",
+      "finalized": false,
+      "assetDescHash": "86a6c5e1afd413815f9cbc4422401f48a463fa7d9e74ad20050fda898dbddb92"
+    }
+  ],
+  "balances": [
+    {
+      "account": 1,
+      "assetId": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "height": 99,
+      "balanceRaw": "0"
+    },
+    {
+      "account": 1,
+      "assetId": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "height": 100,
+      "balanceRaw": "1000"
+    },
+    {
+      "account": 1,
+      "assetId": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "height": 110,
+      "balanceRaw": "1500"
+    },
+    {
+      "account": 1,
+      "assetId": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "height": 120,
+      "balanceRaw": "1200"
+    },
+    {
+      "account": 1,
+      "assetId": "ca86a9fde68321f06d792600bdcf8cc923719db1d052323e01e1a3a99779cab1",
+      "height": 130,
+      "balanceRaw": "1400"
+    },
+    {
+      "account": 1,
+      "assetId": "zec",
+      "height": 279455,
+      "balanceRaw": "1000000",
+      "note": "real faucet transparent receipt",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/faucet_real.db"
+    },
+    {
+      "account": 1,
+      "assetId": "51fc883987556b4f824e56ec2d28b7ac07ab11519cf8fce96e1fe3ff276e408a",
+      "height": 279488,
+      "balanceRaw": "1000000",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/hist_public.db",
+      "note": "HIST issuance (public openings)"
+    },
+    {
+      "account": 1,
+      "assetId": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+      "height": 279491,
+      "balanceRaw": "0",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/multi_history.db",
+      "note": "MULTI multi-height series"
+    },
+    {
+      "account": 1,
+      "assetId": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+      "height": 279492,
+      "balanceRaw": "500000",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/multi_history.db",
+      "note": "MULTI multi-height series"
+    },
+    {
+      "account": 1,
+      "assetId": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+      "height": 279493,
+      "balanceRaw": "500000",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/multi_history.db",
+      "note": "MULTI multi-height series"
+    },
+    {
+      "account": 1,
+      "assetId": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+      "height": 279494,
+      "balanceRaw": "750000",
+      "walletDb": "/workspaces/mounted/projects/zcash-voting/zsa-history/fixtures/multi_history.db",
+      "note": "MULTI multi-height series"
+    }
+  ],
+  "trustAssumptions": [
+    "balances are reconstructed from local wallet note/spend rows (or public issuance openings), not from a cryptographic proof",
+    "this CLI is not a trustless balance verifier",
+    "offline mode trusts wallet-stored headers when no lightwalletd is available"
+  ],
+  "realFaucet": {
+    "address": "tmQzgsihh9cDNMukWkcVHJHADvig1nEqzd9",
+    "amountZat": "1000000",
+    "height": 279455,
+    "txidDisplay": "98399506c564cd0f8b43e67bc7a34d8c1925c280abebd026337aed4c8d30b268",
+    "blockHashHex": "47215dcc1e8e56f2d2d4dc94a137086af0cdb7b05c0a82b263f57ee9a00b6403",
+    "walletDb": "fixtures/faucet_real.db",
+    "note": "Real transparent faucet receipt. Not a ZSA yet; used to validate real-chain snapshot identity + ZEC historical balance."
+  },
+  "selfIssuedAssets": [
+    {
+      "symbol": "HIST",
+      "amountRaw": "1000000",
+      "finalized": true,
+      "height": 279488,
+      "txidDisplay": "ea3ad6489b4cd81aa36fa51d6add90fcd963317e7f453637cb106e7f9d27e06c",
+      "blockHashBase64": "fIiSYDwMtvnHm31LC86+DfdrYFG1lqQjQHWHk51BWQI=",
+      "assetBase": "51fc883987556b4f824e56ec2d28b7ac07ab11519cf8fce96e1fe3ff276e408a",
+      "assetDescHash": "4adaae45a7bf6cb23f65fb7dd2628ad9aedd0c5d7486e77455851df85c8c4c01",
+      "ik": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5",
+      "walletDb": "fixtures/hist_public.db",
+      "note": "Issued by zsa-history PCZT issuer. CompactTx.issuances exposes public note openings."
+    },
+    {
+      "symbol": "MULTI",
+      "assetBase": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+      "assetDescHash": "86a6c5e1afd413815f9cbc4422401f48a463fa7d9e74ad20050fda898dbddb92",
+      "ik": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5",
+      "finalized": false,
+      "events": [
+        {
+          "height": 279492,
+          "txid": "2f24f6c8b5febbe3e11e65a6d5cf3771b0b2ccc074bfd565b6f2288207bf001a",
+          "mintRaw": "500000",
+          "blockHashB64": "LFLtht7GUXlfEvC1H8UYyZ8oS2tA/M3pJTa/+H2y2gE=",
+          "role": "first-issuance"
+        },
+        {
+          "height": 279494,
+          "txid": "b9bf6dfeec270e52263a6234822f9388dc4342aa305def1ef5e6e5eb74dbaa1b",
+          "mintRaw": "250000",
+          "blockHashB64": "j3vaetD0NhbnP3HyjsUTg/0F0Caq2nc/ojUBaTVeJwM=",
+          "role": "re-issuance"
+        }
+      ],
+      "expectedBalances": [
+        {
+          "height": 279491,
+          "balanceRaw": "0"
+        },
+        {
+          "height": 279492,
+          "balanceRaw": "500000"
+        },
+        {
+          "height": 279493,
+          "balanceRaw": "500000"
+        },
+        {
+          "height": 279494,
+          "balanceRaw": "750000"
+        }
+      ],
+      "walletDb": "fixtures/multi_history.db",
+      "note": "Two mints of the same asset at heights 279492 and 279494 \u2014 real ZSA balance series"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "assetName": "HIST",
+  "txidDisplay": "ea3ad6489b4cd81aa36fa51d6add90fcd963317e7f453637cb106e7f9d27e06c",
+  "txidInternal": "6ce0279d7f6e10cb3736457f7e3163d9fc90dd6a1da56fa31ad84c9b48d63aea",
+  "height": 279488,
+  "blockHashB64": "fIiSYDwMtvnHm31LC86+DfdrYFG1lqQjQHWHk51BWQI=",
+  "amountRaw": 1000000,
+  "assetBase": "51fc883987556b4f824e56ec2d28b7ac07ab11519cf8fce96e1fe3ff276e408a",
+  "assetDescHash": "4adaae45a7bf6cb23f65fb7dd2628ad9aedd0c5d7486e77455851df85c8c4c01",
+  "ik": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5",
+  "issuances": [
+    [
+      {
+        "assetDescHash": "StquRae/bLI/Zft90mKK2a7dDF10hud0VYUd+FyMTAE=",
+        "finalize": true,
+        "ik": "AGLTYdgbCHRLgH6C63QXrTwFhc/amG4c/1w9rFQ0dAHF",
+        "issuedAmount": "1000000",
+        "notes": [
+          {
+            "recipient": "zDZgGVkhO2sM25anXBfDpmipfw1qjFzhZKUY6puppQ6nUZH9hhsP8Q5isA==",
+            "rho": "s+5C+V5twU3g3DS0CWrNH1G3Wpe2xZTquvOgIIy4LQk=",
+            "rseed": "mTK0Yv4KbiwrJp6aRcM2B08T0NkGQPEGyVKWFcYin/8="
+          },
+          {
+            "recipient": "AAAAAAAAAAAAAADbAPb2xU6nu0Xr5/Rm7joDIgtNSq94fAIwBCZXcvOrDQ==",
+            "value": "1000000",
+            "rho": "QCAJniT0tf0DyoOU6C9f8NYOgNR77gqmrbxaoSSaHio=",
+            "rseed": "Jb/aoT2pHWAHn5EQQfmxHehd51a/KgdziM25ydxMnK4="
+          }
+        ]
+      }
+    ]
+  ]
+}

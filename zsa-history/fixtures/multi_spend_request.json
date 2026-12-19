@@ -1,0 +1,19 @@
+{
+  "account": 0,
+  "assetBaseHex": "86dc4b7b2414e33e4a648eeb8a265902a15707a202631afccba8a00c144c868e",
+  "assetDescHashHex": "86a6c5e1afd413815f9cbc4422401f48a463fa7d9e74ad20050fda898dbddb92",
+  "ikHex": "0062d361d81b08744b807e82eb7417ad3c0585cfda986e1cff5c3dac54347401c5",
+  "note": {
+    "height": 279492,
+    "recipientHex": "0000000000000000000000db00f6f6c54ea7bb45ebe7f466ee3a03220b4d4aaf787c023004265772f3ab0d",
+    "valueRaw": 500000,
+    "rhoHex": "8d93fb92b41ab486ed7602572412d31a5cf6c6d323026d50f9f8f5e32c65cf39",
+    "rseedHex": "9e97d493b26c8ac3a7f039c075489069a2ff7bf31d44435c32db560404236a31"
+  },
+  "payRaw": 500000,
+  "payDiversifier": 1,
+  "lwdUrl": "https://zsa.methyl.cc",
+  "dryRun": false,
+  "scanFrom": 279491,
+  "fundingUtxo": "cVASVuaHnZ6tQh5CGzshXCczXR1DXtZ52HxVkBTonYNZs7k2uZZW|1baadb74ebe5e6f51eef5d30aa4243dc88932f8234623a26520e27ecfe6dbfb9:0:910000:76a914a7a0db4a2734b65f7a3c112f7f892d5ea9b2b5ba88ac"
+}

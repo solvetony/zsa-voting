@@ -1,0 +1,20 @@
+{
+  "name": "zsa-token-voting",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "test:backend": "pnpm --filter zsa-voting-backend test",
+    "test:fe": "pnpm --filter zsa-voting-fe test",
+    "dev:backend": "pnpm --filter zsa-voting-backend dev",
+    "dev:fe": "pnpm --filter zsa-voting-fe dev",
+    "build:plugin": "pnpm --filter zsa-voting-keychain build",
+    "judge": "bash judge-demo.sh"
+  }
+}

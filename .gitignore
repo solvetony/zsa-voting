@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock.bak
+
+# WXT / extension
+browser-plugin/dist/
+browser-plugin/.wxt/
+browser-plugin/.output/
+
+# Playwright / test
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Env & secrets (never commit)
+.env
+.env.*
+!.env.example
+*.local.json
+tools/wallet.local.json
+**/issuer_mnemonic_DO_NOT_COMMIT.txt
+**/faucet_key_DO_NOT_COMMIT.txt
+**/*DO_NOT_COMMIT*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*~
+
+# Logs & dumps
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+core.*
+*.core
+core
+
+# Coverage / misc
+coverage/
+.nyc_output/
+*.lcov
+.cache/
+tmp/
+temp/

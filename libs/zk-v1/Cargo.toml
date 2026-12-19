@@ -1,0 +1,29 @@
+[package]
+name = "zsa-zk-v1"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Halo2 historical ZSA balance proof (zk-v1) for Snapshot-style voting"
+
+[lib]
+name = "zsa_zk_v1"
+path = "src/lib.rs"
+
+[[bin]]
+name = "zsa-zk-verify"
+path = "src/bin/verify.rs"
+
+[dependencies]
+halo2_proofs = { git = "https://github.com/zcash-shielded-assets/halo2.git", rev = "0e3f1ea9dcba44fa4cd213b3f06b2aee3fc6e90e" }
+halo2_gadgets = { git = "https://github.com/zcash-shielded-assets/halo2.git", rev = "0e3f1ea9dcba44fa4cd213b3f06b2aee3fc6e90e" }
+pasta_curves = "0.6"
+ff = "0.13"
+rand_core = "0.10"
+rand = { version = "0.10", default-features = false, features = ["std", "sys_rng"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hex = "0.4"
+thiserror = "2"
+
+[lints.clippy]
+unwrap_used = "warn"

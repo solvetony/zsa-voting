@@ -1,0 +1,9 @@
+target/
+**/*.rs.bk
+# never commit disposable testnet secrets
+fixtures/*DO_NOT_COMMIT*
+fixtures/issuer_mnemonic_DO_NOT_COMMIT.txt
+fixtures/faucet_key_DO_NOT_COMMIT.txt
+*.local.json
+.env
+core.*
