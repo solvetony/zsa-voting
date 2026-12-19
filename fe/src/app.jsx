@@ -157,7 +157,7 @@ export default function App () {
     <>
       <header className='site-header'>
         <a className='brand' href='#/'><img src='/icon.png' alt='' width='32' height='32' /><span>ZSA Voting</span></a>
-        <nav aria-label='Main navigation'><a className='nav-active' href='#/'>Spaces</a><a href='https://zsa.methyl.cc' target='_blank' rel='noreferrer'>Snapshot API <ExternalLink size={13} /></a></nav>
+        <nav aria-label='Main navigation'><a className='nav-active' href='#/'>Spaces</a></nav>
         <div className='header-actions'>
           <button className='icon-button' type='button' onClick={toggleTheme} aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`} title={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}>{theme === 'light' ? <Moon size={19} /> : <Sun size={19} />}</button>
           {wallet.address
@@ -175,7 +175,7 @@ export default function App () {
             ? <SpacePage spaceId={space} revision={revision} openProposal={() => setDialog('proposal')} />
             : <SpacesPage revision={revision} openCreate={() => setDialog('space')} />}
       </main>
-      <footer><span>ZSA Voting</span><a href='https://zsa.methyl.cc' target='_blank' rel='noreferrer'>Historical ZSA balances · zsa.methyl.cc <ArrowUpRight size={13} /></a></footer>
+      <footer><span>ZSA Voting</span><a href='https://faucet.zsa.methyl.cc' target='_blank' rel='noreferrer'>faucet <ArrowUpRight size={13} /></a></footer>
       {dialog === 'space' && <SpaceDialog close={() => setDialog('')} saved={refresh} />}
       {dialog === 'proposal' && space && <ProposalDialog spaceId={space} close={() => setDialog('')} saved={refresh} />}
     </>
@@ -243,7 +243,7 @@ function SpacePage ({ spaceId, revision, openProposal }) {
     <>
       <a className='back-link' href='#/'><ArrowLeft size={16} />All spaces</a>
       <div className='page-heading'><div><p className='eyebrow'>{value.tokenInfo.symbol || 'ZSA token'}</p><h1>{value.data.name}</h1><p>{value.data.description}</p></div>{wallet.address === value.address && <button className='primary' onClick={openProposal}><Plus size={18} />New proposal</button>}</div>
-      <div className='space-facts'><span><span>Token</span><a href='https://zsa.methyl.cc' target='_blank' rel='noreferrer'>{short(value.tokenInfo.assetBase || value.data.assetBase)} <ExternalLink size={13} /></a></span><span><span>Owner</span><code>{short(value.address)}</code></span><span><span>Receipt</span><Receipt record={value} /></span></div>
+      <div className='space-facts'><span><span>Token</span><code title={value.tokenInfo.assetBase || value.data.assetBase}>{value.tokenInfo.assetBase || value.data.assetBase}</code></span><span><span>Owner</span><code>{short(value.address)}</code></span><span><span>Receipt</span><Receipt record={value} /></span></div>
       <div className='section-heading'><h2>Proposals</h2><span>{items.length} {items.length === 1 ? 'proposal' : 'proposals'}</span></div>
       <Notice error={proposals.error || error} />
       {proposals.loading ? <Loading /> : <section className='proposal-list'>{items.map(proposal => <a className='proposal-row' href={`#/spaces/${spaceId}/proposals/${proposal.cid}`} key={proposal.cid}><div><span className={`tag ${phase(proposal.data).toLowerCase()}`}>{phase(proposal.data)}</span><h3>{proposal.data.title}</h3><p>Snapshot #{(proposal.data.snapshotHeight ?? proposal.data.snapshotHeights?.zcash ?? 0).toLocaleString()} · Ends {date(proposal.data.endDate)}</p></div><ChevronRight size={20} /></a>)}{!items.length && <div className='empty-state'><Vote size={26} /><h2>No proposals yet</h2><p>New proposals will appear here.</p></div>}</section>}
