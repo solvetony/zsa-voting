@@ -60,3 +60,6 @@ coverage/
 .cache/
 tmp/
 temp/
+
+# extracted extension (from zip)
+plugin-dist/zsa-voting-keychain/

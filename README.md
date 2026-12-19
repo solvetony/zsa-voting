@@ -61,13 +61,44 @@ npm install -g pnpm
 
 **Dependencies:** see `backend/package.json`, `fe/package.json`, `browser-plugin/package.json`; Rust crates in `zsa-history/Cargo.toml` and `libs/zk-v1/Cargo.toml`.
 
-**Installation steps:**
+**Prebuilt binaries — Linux x86_64 only:**
+
+These ELF binaries will **not** run on macOS or Windows. Other platforms: rebuild with Rust (below).
+
+| Binary | Path | Purpose |
+|---|---|---|
+| `zsa-history` | `bin/zsa-history` (linux-x64) | Historical balance, `network-info`, mint (`issue`), Orchard spend |
+| `zsa-zk-verify` | `bin/zsa-zk-verify` (linux-x64) | Halo2 `zk-v1` proof verifier (JSON on stdin) |
+
+```bash
+./bin/zsa-history network-info --lwd-url https://zsa.methyl.cc --json
+echo '{"proof":"<hex>","publicInputs":{...}}' | ./bin/zsa-zk-verify
+```
+
+**Chrome extension (prebuilt zip):** `plugin-dist/zsa-voting-keychain.zip`
+
+Chrome cannot Load unpacked from a zip — unzip first:
+
+```bash
+cd plugin-dist
+unzip zsa-voting-keychain.zip -d zsa-voting-keychain
+# chrome://extensions → Developer mode → Load unpacked → zsa-voting-keychain/
+```
+
+**Installation steps (optional rebuild):**
 
 ```bash
 pnpm i                          # workspace: backend + fe + browser-plugin
 cd zsa-history && cargo build --release --features issuer
 cd ../libs/zk-v1 && cargo build --release
-cd ../browser-plugin && pnpm i && pnpm build   # optional WXT → dist/chrome-mv3
+cd ../browser-plugin && pnpm i && pnpm build   # → dist/chrome-mv3
+```
+
+Copy release binaries into `bin/` if you rebuild:
+
+```bash
+cp zsa-history/target/release/zsa-history bin/
+cp libs/zk-v1/target/release/zsa-zk-verify bin/
 ```
 
 ## 5. Running the Project
@@ -93,7 +124,7 @@ cd backend && pnpm exec node tools/setup-demo.js
 **ZSA Faucet:** https://faucet.zsa.methyl.cc  
 Then `node tools/zsa.js init-wallet` → `issue` → `send` (see `backend/tools/zsa.js`).
 
-**Chrome extension:** `chrome://extensions` → Developer mode → **Load unpacked** → `browser-plugin/dist` or `browser-plugin/dist/chrome-mv3`.
+**Chrome extension:** unzip `plugin-dist/zsa-voting-keychain.zip` → **Load unpacked** the extracted folder.
 
 ## 6. Testing
 
@@ -115,6 +146,31 @@ cd fe && pnpm exec playwright test --project=desktop
 | zcore Method A + note-set root | 3/3 |
 | MULTI series 0→500k→750k→250k | Pass (`zsa-history/docs/orchard-spend.md`) |
 | Snapshot hash vs lightwalletd | `snapshotVerified: true` |
+
+## Screenshots
+
+**Frontend — spaces list**
+
+![Spaces](docs/screenshots/fe-spaces.png)
+
+**Frontend — proposal + vote panel**
+
+![Proposal](docs/screenshots/fe-proposal.png)
+
+**Frontend — vote receipt (Validate proof)**
+
+![Vote receipt](docs/screenshots/fe-vote-receipt.png)
+
+**Browser extension popup** (`plugin-dist/zsa-voting-keychain.zip`)
+
+![Plugin popup](docs/screenshots/plugin-popup.png)
+
+| File | Path |
+|---|---|
+| Spaces | `docs/screenshots/fe-spaces.png` |
+| Proposal | `docs/screenshots/fe-proposal.png` |
+| Vote receipt | `docs/screenshots/fe-vote-receipt.png` |
+| Extension popup | `docs/screenshots/plugin-popup.png` |
 
 ## 7. Project Limitations
 

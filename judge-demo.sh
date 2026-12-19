@@ -36,7 +36,7 @@ echo
 
 echo "== 5. Browser extension (Chrome) =="
 echo "   chrome://extensions → Developer mode → Load unpacked"
-echo "   select: $ROOT/browser-plugin/dist  (or dist/chrome-mv3 after wxt build)"
+echo "   unzip plugin-dist/zsa-voting-keychain.zip -d /tmp/zsa-ext"
 echo "   open FE: cd fe && npm run dev  →  http://127.0.0.1:5173"
 echo
 
