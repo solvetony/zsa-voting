@@ -1,0 +1,13 @@
+Browser plugin licensing
+========================
+
+This Chrome extension is based on / ports code from anoma/zillions
+`apps/keychain` (GPL-3.0): https://github.com/anoma/zillions
+
+Therefore this `browser-plugin/` directory is licensed under
+GNU General Public License v3.0 (GPL-3.0).
+
+The rest of this repository (backend, fe, zsa-history, libs) is MIT — see
+../LICENSE.
+
+If you distribute the extension, include GPL-3.0 source or an offer for it.

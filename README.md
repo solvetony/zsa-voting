@@ -184,3 +184,10 @@ cd fe && pnpm exec playwright test --project=desktop
 - S3/IPFS required for full run; unit tests mock storage
 - Issuer keys are testnet-only and gitignored (`backend/tools/wallet.local.json`)
 
+## License
+
+| Path | License |
+|---|---|
+| `backend/`, `fe/`, `zsa-history/`, `libs/` | [MIT](LICENSE) |
+| `browser-plugin/` | GPL-3.0 (derived from [anoma/zillions](https://github.com/anoma/zillions) keychain)|
+
